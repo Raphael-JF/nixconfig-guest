@@ -1,5 +1,16 @@
-{ pkgs, ...}:
+{ lib, pkgs, config, ...}:
 {
+
+  virtualisation.vmVariant = {
+    virtualisation.sharedDirectories.host-ssh = {
+      source = "/etc/ssh";
+      target = "/mnt/host-ssh";
+    };
+
+    sops.age.sshKeyPaths = lib.mkForce [
+      "/mnt/host-ssh/ssh_host_ed25519_key"
+    ];
+  };
   swapDevices = [{
     device = "/var/lib/swapfile";
     size = 8 * 1024; # en MiB, donc 8 Gio
@@ -7,12 +18,12 @@
 
 
   fileSystems."/" = {
-    device = "/dev/disk/by-uuid/209dd75b-2e77-4b3b-9171-0290e7636c3c";
+    device = "/dev/disk/by-uuid/XXXX";
     fsType = "ext4";
   };
 
   fileSystems."/boot" = {
-    device = "/dev/disk/by-uuid/2057-124B";
+    device = "/dev/disk/by-uuid/XXXX";
     fsType = "vfat";
   };
 

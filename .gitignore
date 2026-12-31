@@ -1,0 +1,3 @@
+user.nix
+.sops.yaml
+passwords.yaml

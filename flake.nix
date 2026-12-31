@@ -26,7 +26,8 @@ outputs = { self, ... }@inputs:
 
       modules = [
         inputs.sopsNix.nixosModules.sops
-        ./configuration.nix
+        ./common
+        ./user.nix
       ];
     };
 }
