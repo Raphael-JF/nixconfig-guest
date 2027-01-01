@@ -1,0 +1,71 @@
+{
+  "nodes": {
+    "myNvim": {
+      "inputs": {
+        "nixpkgs": [
+          "stable-nixpkgs"
+        ]
+      },
+      "locked": {
+        "dir": "packages/nvim",
+        "lastModified": 1798744885,
+        "narHash": "sha256-X8Ox23GwrsQqyIj8zpjHUNvQctJk8oJH8OUAGw8eWp8=",
+        "owner": "Raphael-JF",
+        "repo": "nixconfig",
+        "rev": "b3c3d2dc126ff021bfb489e8160839a4e2e1bb2b",
+        "type": "github"
+      },
+      "original": {
+        "dir": "packages/nvim",
+        "owner": "Raphael-JF",
+        "repo": "nixconfig",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "myNvim": "myNvim",
+        "sopsNix": "sopsNix",
+        "stable-nixpkgs": "stable-nixpkgs"
+      }
+    },
+    "sopsNix": {
+      "inputs": {
+        "nixpkgs": [
+          "stable-nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796704025,
+        "narHash": "sha256-aE8NIdGrZ/b9c6htSyYU7kl9tEXyLayCduCYMewX1Yw=",
+        "owner": "Mic92",
+        "repo": "sops-nix",
+        "rev": "031cadb3ecf121a36c6808fd920bc7475e4215e7",
+        "type": "github"
+      },
+      "original": {
+        "owner": "Mic92",
+        "repo": "sops-nix",
+        "type": "github"
+      }
+    },
+    "stable-nixpkgs": {
+      "locked": {
+        "lastModified": 1798703951,
+        "narHash": "sha256-nQAwnpTmcUIDa69zhFZA75nCjxIBDa08l4Eq1ZQAhQ0=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "32495c760d5d963a175b0048d9447612acc3574f",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-26.11",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}

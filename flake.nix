@@ -7,7 +7,7 @@
     sopsNix.url = "github:Mic92/sops-nix";
     sopsNix.inputs.nixpkgs.follows = "stable-nixpkgs";
 
-    myNvim.url = "github:TON_USER/nixconfig?dir=packages/nvim";
+    myNvim.url = "github:Raphael-JF/nixconfig?dir=packages/nvim";
     myNvim.inputs.nixpkgs.follows = "stable-nixpkgs";
   };
 
@@ -32,7 +32,7 @@ outputs = { self, ... }@inputs:
       modules = [
         inputs.sopsNix.nixosModules.sops
         ./common
-        ./user.nix
+        ./user
       ];
     });
   };

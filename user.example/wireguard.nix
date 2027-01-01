@@ -8,7 +8,7 @@ lib.mkMerge [
   (wg.mkWgQuick {
     interface = "wg-guest";
     address = [ "10.102.0.2/24" ];
-    privateKeySecret = "katty-wg-guest";
+    privateKeySecret = "wg-guest-private";
 
     peers = [
       # server
