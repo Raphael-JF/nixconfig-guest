@@ -15,6 +15,8 @@ lib.mkMerge [
       {
         publicKey = "7DFI4PCGtfOCOjOJXnoTvwgGB8XrCdzaH2CnVB1nJgg=";
         allowedIPs = [ "10.102.0.1/32" ];
+        endpoint = "raph-server.duckdns.org:51822";
+        persistentKeepalive = 25;
       }
     ];
   })
