@@ -23,6 +23,6 @@
       pkgs.nil
   ];
 
-  nix.registry.nixpkgs.flake = inputs."nixpkgs";
+  nix.registry.nixpkgs.flake = inputs."stable-nixpkgs";
   nix.channel.enable = false;
 }

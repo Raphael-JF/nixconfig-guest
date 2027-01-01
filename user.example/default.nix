@@ -9,7 +9,6 @@
   virtualisation.vmVariant = {
     virtualisation.memorySize = 4096;   # à ajuster à la RAM de son PC
     virtualisation.cores = 2;
-    users.users.mamie.initialPassword = "test";  # adapte le nom d'utilisateur
     virtualisation.sharedDirectories.host-ssh = {
       source = "/etc/ssh";
       target = "/mnt/host-ssh";
