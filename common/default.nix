@@ -2,6 +2,12 @@
 {
   imports = [
     ./bash.nix
-    ./wireguard
+    ./boot.nix
+    ./kitty.nix
+    ./locale.nix
+    ./nvim.nix
+    ./packages.nix
+    ./security.nix
+    ./gnome.nix
   ];
 }

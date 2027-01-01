@@ -10,7 +10,7 @@
 
     shellAliases = lib.mkMerge ([{
       battery = "cat /sys/class/power_supply/BAT0/capacity";
-      rebuild = "nh os switch ~/nixconfig-guest -H ${config.networking.hostName}";
+      rebuild = "nh os switch path:~/nixconfig-guest -H default";
 
       ls = "eza --icons=auto";
       ll = "eza --icons=auto -lah --group";

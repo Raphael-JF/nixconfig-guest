@@ -6,6 +6,9 @@
 
     sopsNix.url = "github:Mic92/sops-nix";
     sopsNix.inputs.nixpkgs.follows = "stable-nixpkgs";
+
+    myNvim.url = "github:TON_USER/nixconfig?dir=packages/nvim";
+    myNvim.inputs.nixpkgs.follows = "stable-nixpkgs";
   };
 
 outputs = { self, ... }@inputs:
@@ -16,7 +19,9 @@ outputs = { self, ... }@inputs:
       config.allowUnfree = true;
     };
   in
-    lib.nixosSystem {
+    {
+    nixosConfigurations.default = 
+    (lib.nixosSystem {
       system = "x86_64-linux";
       inherit pkgs;
 
@@ -29,5 +34,6 @@ outputs = { self, ... }@inputs:
         ./common
         ./user.nix
       ];
-    };
+    });
+  };
 }
