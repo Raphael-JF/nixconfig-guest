@@ -10,7 +10,7 @@
     virtualisation.memorySize = 4096;   # à ajuster à la RAM de son PC
     virtualisation.cores = 2;
     virtualisation.sharedDirectories.host-ssh = {
-      source = "/etc/ssh";
+      source = "/home/raph/keys";
       target = "/mnt/host-ssh";
     };
 
