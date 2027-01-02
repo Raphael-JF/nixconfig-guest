@@ -5,6 +5,7 @@
     ./wireguard.nix
     ./nix.nix
     ./user.nix
+    ./hardware-configuration.nix
   ];
   virtualisation.vmVariant = {
     virtualisation.memorySize = 4096;   # à ajuster à la RAM de son PC
